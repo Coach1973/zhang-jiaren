@@ -1,0 +1,167 @@
+{
+  "page": "張嘉仁顧問個人品牌網頁",
+  "total": 17,
+  "style_zh": "畫風：溫暖的編輯插畫，水粉加細墨線，畫在帶淡淡方格紋（呼應 iSquare 的「方格」與計畫書方格紙）的米白紙上；主色琥珀黃 #F5B21B、計畫書藍 #1E3A5F，點綴色銅橘 #C8692B，底色暖米白 #FFF7E6。明亮、積極、乾淨留白。真人過去的事一律用插畫，不做成假老照片。",
+  "style_en": "Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator.",
+  "palette": {
+    "amber": "#F5B21B",
+    "navy": "#1E3A5F",
+    "copper": "#C8692B",
+    "cream": "#FFF7E6"
+  },
+  "images": [
+    {
+      "id": "IMG-001",
+      "section": "學經歷・重要時刻 1（逢甲電子）",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt": "A young Taiwanese engineering student in the early 1980s at a university electronics lab bench, carefully soldering a green circuit board under a desk lamp, oscilloscope and resistors around him, focused and hopeful. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 4:3. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "大學時代在逢甲電子系實驗室焊電路板的年輕工程系學生"
+    },
+    {
+      "id": "IMG-002",
+      "section": "學經歷・重要時刻 2（金屬中心）",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt": "A researcher in a white lab coat inside a metals research laboratory, holding a polished round metal sputtering target disc up to the light, shelves of metal samples and a vacuum chamber behind. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 4:3. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "在金屬中心研究室拿著金屬靶材檢視的研究員"
+    },
+    {
+      "id": "IMG-003",
+      "section": "專長・大卡（政府補助與計畫書撰寫）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "09_課程封面_西裝照.jpg",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo), wearing a navy blazer, sitting at a bright meeting table with a small-business owner, together reviewing a thick bound grant proposal with colored tabs, a Gantt chart printout and an amber highlighter on the table, laptop open, warm encouraging atmosphere. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "張顧問陪中小企業主一起修改政府補助計畫書"
+    },
+    {
+      "id": "IMG-004",
+      "section": "專長・小卡（產業分析與市場調查）",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt": "Conceptual still life of industry analysis: a large magnifying glass over a stylized market map, rising bar charts and connected dots like an intelligence board, sticky notes and a cup of tea on a desk. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 4:3. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "產業分析與情報蒐集的概念圖：放大鏡、市場地圖、趨勢圖"
+    },
+    {
+      "id": "IMG-005",
+      "section": "專長・小卡（智財與創新管理）",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "無",
+      "prompt": "Conceptual illustration of intellectual property strategy: a glowing lightbulb invention protected inside a geometric shield, patent document folders with ribbon seals, small gears turning into coins to suggest licensing value. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 4:3. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "智財佈局與獲利的概念圖：燈泡發明、防護盾、專利文件"
+    },
+    {
+      "id": "IMG-006",
+      "section": "專長・小卡（AI 助手與第二大腦）",
+      "type": "概念",
+      "ratio": "4:3",
+      "reference_photo": "09_課程封面_西裝照.jpg",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo) at a laptop, friendly abstract AI helper shapes (soft rounded document icons and speech bubbles without any writing) floating out of the screen and organizing stacks of papers into neat folders. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 4:3. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "張顧問用 AI 助手整理資料、協作寫計畫書"
+    },
+    {
+      "id": "IMG-007",
+      "section": "生活事蹟・起點（逢甲電子）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt": "A young Taiwanese man in his early twenties in the 1980s, graduating from an engineering department, standing on a sunny campus path holding a rolled diploma and a small circuit board, looking ahead with optimism, trees and an old brick building behind. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "年輕時從電子工程系畢業、準備踏入職場的身影"
+    },
+    {
+      "id": "IMG-008",
+      "section": "生活事蹟・金屬中心 20 年",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "02_專訪_聞聲日日秀_0100.jpg",
+      "prompt": "A continuous storytelling panorama of one man's 20-year career at a metals research institute, the same man shown four times left to right as he matures: young research engineer at a lab bench, industry analyst at a desk of reports and charts, project planner at a whiteboard with a timeline, and finally a project director, a middle-aged man with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo), presenting to a team. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "金屬中心 20 年：研發工程師→產業分析師→專案企劃→計畫主持人"
+    },
+    {
+      "id": "IMG-009",
+      "section": "生活事蹟・進修（管理碩士＋產業分析師認證）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "02_專訪_聞聲日日秀_0100.jpg",
+      "prompt": "A middle-aged Taiwanese professional with glasses attending an evening graduate management class after work, notebook full of diagrams, warm classroom lights, a framed analyst certificate shape (blank, no writing) and a graduation cap on a nearby shelf. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "下班後進修管理碩士、取得產業分析師認證"
+    },
+    {
+      "id": "IMG-010",
+      "section": "生活事蹟・現在（把 AI 帶進計畫書）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "09_課程封面_西裝照.jpg",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo) teaching a small workshop of business people with laptops, a large screen behind him showing abstract flowchart shapes of AI assistants collaborating (no readable text), attendees smiling and taking notes. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "張顧問帶企業學員用 AI 協作撰寫計畫書"
+    },
+    {
+      "id": "IMG-011",
+      "section": "公益足跡・模式卡 1（產學串接）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt": "A sunny bridge built from stacked books and metal beams connecting a university campus on one side and a row of small factories on the other, students and engineers walking across toward each other. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "產學串接：把學校與產業接起來的橋"
+    },
+    {
+      "id": "IMG-012",
+      "section": "公益足跡・模式卡 2（青創陪跑）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "09_課程封面_西裝照.jpg",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo) sitting with two young entrepreneurs at a cafe-like startup space, sketching a business plan on paper together, a small potted sprout on the table symbolizing growth. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "青創陪跑：陪年輕創業者一起擬計畫"
+    },
+    {
+      "id": "IMG-013",
+      "section": "公益足跡・模式卡 3（ESG 人才培育）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt": "A bright corporate training room where employees gather around a table with a green leaf-shaped model, solar panel and recycling icons as simple shapes, a trainer pointing to a sustainability diagram without text. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "ESG 教育訓練：把永續帶進企業課堂"
+    },
+    {
+      "id": "IMG-014",
+      "section": "公益足跡・時間線（高雄市榮譽指導員協進會）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "09_課程封面_西裝照.jpg",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo) at a community association meeting in Kaohsiung, shaking hands with a school representative and a factory owner around a round table, harbor city skyline softly visible through the window. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "榮譽指導員協進會：推動產學合作與創業協助"
+    },
+    {
+      "id": "IMG-015",
+      "section": "公益足跡・時間線（ESGA 協會）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt": "A group of business people planting a young tree together in a sunny park next to a training center, notebooks under their arms, symbolizing sustainability education. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "ESGA 協會：推動永續教育訓練"
+    },
+    {
+      "id": "IMG-016",
+      "section": "公益足跡・時間線（台灣商策會）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "無",
+      "prompt": "A lively business innovation exchange forum, small groups of entrepreneurs around standing tables with product prototypes, warm lights, sense of sharing ideas. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "商策會：商業創新交流"
+    },
+    {
+      "id": "IMG-017",
+      "section": "公益足跡・時間線（大專院校業界講師）",
+      "type": "概念",
+      "ratio": "16:9",
+      "reference_photo": "01_演講_高雄市青年局講者照.webp",
+      "prompt": "a friendly Taiwanese man in his early sixties with short silver-grey hair and dark rectangular glasses (likeness based on the reference photo) giving a guest lecture in a university lecture hall, students raising hands with curiosity, he gestures toward a blank projection screen, sunlight through tall windows. Warm editorial illustration in gouache with fine ink linework, painted on warm cream paper with a faint square-grid texture, soft morning daylight, limited palette of amber yellow (#F5B21B), deep proposal-navy (#1E3A5F), copper accent (#C8692B) and warm cream (#FFF7E6), bright, optimistic and calm, clean composition with generous negative space, consistent hand of a single illustrator. Aspect ratio 16:9. No text, no letters, no numbers, no labels, no watermark, no logo.",
+      "note_zh": "在大學擔任業界講師，把產業實務帶進校園"
+    }
+  ]
+}
